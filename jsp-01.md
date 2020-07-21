@@ -61,7 +61,7 @@ Servlet
 Servlet 클래스는 HttpServlet 클래스를 상속 받음
 
 protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {   
-HttpServletRequest : 클라이언트의 요청처리객체
+HttpServletRequest : 클라이언트의 요청처리객체   
 HttpServletResponse : 클라이언트의 응답처리객체
 
 Get 방식 : URL 값으로 정보가 전송되어 보안에 약함. // doGet() 메소드   
