@@ -64,8 +64,8 @@ protected void doGet(HttpServletRequest request, HttpServletResponse response) t
 HttpServletRequest : 클라이언트의 요청처리객체
 HttpServletResponse : 클라이언트의 응답처리객체
 
-Get 방식 : URL 값으로 정보가 전송되어 보안에 약함. // doGet() 메소드
-Post 방식 : header를 이용해 정보가 전송되어 보안에 강함. // doPost() 메소드
+Get 방식 : URL 값으로 정보가 전송되어 보안에 약함. // doGet() 메소드   
+Post 방식 : header를 이용해 정보가 전송되어 보안에 강함. // doPost() 메소드   
 
 doGet()
  - html 내 form 태그의 method 속성이 get일 경우 호출된다.
