@@ -58,7 +58,7 @@ java 파일 내에서
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Servlet
-Servlet 클래스는 HttpServlet 클래스를 상속 받음
+-Servlet 클래스는 HttpServlet 클래스를 상속 받음
 
 protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {   
 HttpServletRequest : 클라이언트의 요청처리객체   
