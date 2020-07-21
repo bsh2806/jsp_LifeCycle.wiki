@@ -98,4 +98,33 @@ Servlet 선처리, 후처리
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+HTML Form 태그   
+ - 서버 쪽으로 정보를 전달할 때 사용하는 태그
+
+input    
+속성(type, name, value)    
+ - type : 태그 종류 지정(ex. text, password, submit, checkbox, radio, reset)
+ - name : input 태그 이름
+ - value : name에 해당하는 값(ex. name = value)
+
+<form action="FormEx" method="post">   
+ - FormEx : 요청하는 컴포턴트 이름 (서블릿맵핑 이름)
+ - post : 요청을 처리하는 방식 
+
+Servlet Parameter   
+Form 태그의 submit 버튼을 클릭하여 데이터를 서버로 전송하면, 해당 파일(Servlet)에서는 HttpServletRequest 객체를 이용하여 Parameter 값을 얻을 수 있다.
+
+Servlet 파일 - 관련 메소드   
+ - getParameter("name") : name에 들어있는 value 값을 반환
+ - getParameterValue("name") : 체크박스처럼 value 값이 여러개일 때 사용(배열)
+ - getParameterNames() : HTML에서 넘어온 name들 보여주기
+
+한글 처리
+ - Get 방식 : <Connector URIEncoding="EUC-KR", port=   
+                 'server.xml'에서 'Connector'를 찾아서 'URIEncoding="EUC-KR"'을 입력한다.   
+ - Post 방식 : request.setCharacterEncoding("EUC-KR");   
+                  doPost 메소드 내에 위 메소드를 삽입.   
+
+---
+
 
