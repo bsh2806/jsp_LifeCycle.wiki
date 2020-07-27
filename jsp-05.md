@@ -31,10 +31,10 @@ try {
 EL (Expression Language)
 표현식 또는 액션 태그를 대신해서 값을 표현하는 언어이다.
 <% =value %>  -------->  ${value}   
-    표현식                      EL
+    표현식     -------->                 EL
 
 <jsp:getProperty name="member" property="name" />  -------->  ${member.name}   
-액션 태그                                                                        EL
+액션 태그                                           -------->                             EL
 
 내장 객체
 pageScope : page 객체를 참조하는 객체  ${pageScope.page_name}   
